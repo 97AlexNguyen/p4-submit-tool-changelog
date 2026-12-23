@@ -2,8 +2,10 @@
   "$schemaVersion": 2,
   "unreleased": {
     "added": [
-      "See what is new in later versions from the changelog, before updating the app."
+      "See what is new in later versions from the changelog, before updating the app.",
+      "test"
     ],
+
     "changed": [],
     "fixed": []
   },
