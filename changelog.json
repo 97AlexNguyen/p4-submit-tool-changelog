@@ -3,7 +3,8 @@
   "unreleased": {
     "added": [
       "See what is new in later versions from the changelog, before updating the app.",
-      "Publish a new version of an exported custom tool package to the same folder, so installed profiles receive the update."
+      "Publish a new version of an exported custom tool package to the same folder, so installed profiles receive the update.",
+      "Kintsugi theme: white porcelain with statuses as bowls, cracks mended with gold where there is a fix, and a kiln on the Submit button."
     ],
     "changed": [],
     "fixed": []
@@ -116,6 +117,10 @@
     },
     "Publish a new version of an exported custom tool package to the same folder, so installed profiles receive the update.": {
       "id": "1f7308672c1a2658b2b88ce72201ecb82012e1b7",
+      "date": "2026-12-23"
+    },
+    "Kintsugi theme: white porcelain with statuses as bowls, cracks mended with gold where there is a fix, and a kiln on the Submit button.": {
+      "id": "1970c77d6d791ca8b946f2e64240c1270e4fdd75",
       "date": "2026-12-23"
     }
   }
