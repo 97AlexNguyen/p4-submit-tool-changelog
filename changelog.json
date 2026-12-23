@@ -4,7 +4,8 @@
     "added": [
       "See what is new in later versions from the changelog, before updating the app.",
       "Publish a new version of an exported custom tool package to the same folder, so installed profiles receive the update.",
-      "Kintsugi theme: white porcelain with statuses as bowls, cracks mended with gold where there is a fix, and a kiln on the Submit button."
+      "Kintsugi theme: white porcelain with statuses as bowls, cracks mended with gold where there is a fix, and a kiln on the Submit button.",
+      "Silent Night theme: a snowy night with statuses hung on a string of lights, candy cane stripes on what is selected, and a present on the Submit button."
     ],
     "changed": [],
     "fixed": []
@@ -121,6 +122,10 @@
     },
     "Kintsugi theme: white porcelain with statuses as bowls, cracks mended with gold where there is a fix, and a kiln on the Submit button.": {
       "id": "1970c77d6d791ca8b946f2e64240c1270e4fdd75",
+      "date": "2026-12-23"
+    },
+    "Silent Night theme: a snowy night with statuses hung on a string of lights, candy cane stripes on what is selected, and a present on the Submit button.": {
+      "id": "cce9dafa94424cf017719942b50266353c6b4203",
       "date": "2026-12-23"
     }
   }
