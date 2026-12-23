@@ -2,7 +2,8 @@
   "$schemaVersion": 2,
   "unreleased": {
     "added": [
-      "See what is new in later versions from the changelog, before updating the app."
+      "See what is new in later versions from the changelog, before updating the app.",
+      "Publish a new version of an exported custom tool package to the same folder, so installed profiles receive the update."
     ],
     "changed": [],
     "fixed": []
@@ -111,6 +112,10 @@
     },
     "See what is new in later versions from the changelog, before updating the app.": {
       "id": "81666fc4537292dda22508c0488ecd0738c324f1",
+      "date": "2026-12-23"
+    },
+    "Publish a new version of an exported custom tool package to the same folder, so installed profiles receive the update.": {
+      "id": "1f7308672c1a2658b2b88ce72201ecb82012e1b7",
       "date": "2026-12-23"
     }
   }
