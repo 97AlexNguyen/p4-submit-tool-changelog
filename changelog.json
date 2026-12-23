@@ -1,0 +1,111 @@
+{
+  "$schemaVersion": 2,
+  "unreleased": {
+    "added": [],
+    "changed": [],
+    "fixed": []
+  },
+  "releases": [
+    {
+      "version": "0.1.0",
+      "summary": "New Galaxy and Woodwork themes, a rebuilt Metal Plate, and a changelog with dates and commit links.",
+      "added": [
+        "See the date of each changelog entry and open its commit on GitHub.",
+        "Galaxy theme: a realistic night sky with a spiral galaxy, statuses as planets and stars, and a black hole on the Submit button.",
+        "Woodwork theme: dark boards with dovetailed corners, statuses as slices of a branch, and a wooden seal on the Submit button."
+      ],
+      "changed": [
+        {
+          "kind": "ui",
+          "text": "Switching categories in the custom tools bar now slides the tab underline and fades in the tools."
+        },
+        {
+          "kind": "ui",
+          "text": "Changed entries in the changelog are now grouped into Behavior, UI and Performance."
+        },
+        {
+          "kind": "ui",
+          "text": "The changelog now animates tabs, filters and its timeline, and a moving light marks the newest release."
+        },
+        {
+          "kind": "ui",
+          "text": "Setup now names the program to close when it cannot replace an installed version that is open elsewhere."
+        },
+        {
+          "kind": "ui",
+          "text": "Metal Plate now looks like screwed-down steel plates and shows statuses as factory lamps instead of tinted boxes."
+        },
+        {
+          "kind": "ui",
+          "text": "Neon Cyberpunk and Plasma Wave are redesigned, each with its own panels, statuses and buttons."
+        },
+        {
+          "kind": "ui",
+          "text": "The theme list is grouped into Materials and Glow."
+        }
+      ],
+      "fixed": []
+    },
+    {
+      "version": "0.0.1",
+      "summary": "Review, validate and submit Perforce changelists from one Windows desktop app.",
+      "added": [
+        "Switch between project profiles with their own Perforce connections and workspaces.",
+        "Browse pending and recently submitted changelists and inspect the revision history of individual files.",
+        "Create changelists, edit descriptions, and move, shelve, unshelve or revert files.",
+        "Import and enable project validation producers to check changelists automatically and review findings by file.",
+        "Preview and submit a whole changelist or selected files after acknowledging any findings that require review.",
+        "Run custom tools on demand or automatically, and share them with your team as packages."
+      ],
+      "changed": [
+        {
+          "kind": "behavior",
+          "text": "A profile without a saved Perforce connection now asks you to set up the connection before choosing a producer, since producers run with it."
+        }
+      ],
+      "fixed": []
+    }
+  ],
+  "commits": {
+    "A profile without a saved Perforce connection now asks you to set up the connection before choosing a producer, since producers run with it.": {
+      "id": "df8a230d1a48233c40cdaf882c16a3150afd538e",
+      "date": "2026-12-17"
+    },
+    "Switching categories in the custom tools bar now slides the tab underline and fades in the tools.": {
+      "id": "a1cc0ec563634dafc836ea5d421eac4295dbc9d5",
+      "date": "2026-12-22"
+    },
+    "Changed entries in the changelog are now grouped into Behavior, UI and Performance.": {
+      "id": "681256cc5c80842bb35c8bbb8f1e0ca9d94790d3",
+      "date": "2026-12-22"
+    },
+    "See the date of each changelog entry and open its commit on GitHub.": {
+      "id": "51b6d7a51eba3ca1e55a4e6676c45dc26b278e1e",
+      "date": "2026-12-22"
+    },
+    "The changelog now animates tabs, filters and its timeline, and a moving light marks the newest release.": {
+      "id": "e37d193cf65491d3908e10e76a4bb22d78dd1c61",
+      "date": "2026-12-22"
+    },
+    "Setup now names the program to close when it cannot replace an installed version that is open elsewhere.": {
+      "id": "074211ed6c4e34fddfcbe05d278669f0bf2d444f",
+      "date": "2026-12-22"
+    },
+    "Metal Plate now looks like screwed-down steel plates and shows statuses as factory lamps instead of tinted boxes.": {
+      "id": "221c72e063d4514c719fbc85e60eec546ab4fb6b",
+      "date": "2026-12-23"
+    },
+    "Galaxy theme: a realistic night sky with a spiral galaxy, statuses as planets and stars, and a black hole on the Submit button.": {
+      "id": "6f62cf840992350b7a43a6afdc9e270b20515893",
+      "date": "2026-12-23"
+    },
+    "Woodwork theme: dark boards with dovetailed corners, statuses as slices of a branch, and a wooden seal on the Submit button.": {
+      "id": "e92393ae57e2993d6c71528c158a4ac60e3689e7",
+      "date": "2026-12-23"
+    },
+    "The theme list is grouped into Materials and Glow.": {
+      "id": "e92393ae57e2993d6c71528c158a4ac60e3689e7",
+      "date": "2026-12-23"
+    }
+  }
+}
