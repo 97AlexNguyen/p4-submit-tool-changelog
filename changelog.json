@@ -9,7 +9,9 @@
       "See a dot on the Settings button when a new version is available, and open Settings to read what changed."
     ],
     "changed": [],
-    "fixed": []
+    "fixed": [
+      "Neon Cyberpunk's dialogs and menus fade from cyan to fuchsia again instead of being one dark color."
+    ]
   },
   "releases": [
     {
@@ -131,6 +133,10 @@
     },
     "See a dot on the Settings button when a new version is available, and open Settings to read what changed.": {
       "id": "e19d8ede627b0f5bea56c894043da63cdef3d4bd",
+      "date": "2026-12-24"
+    },
+    "Neon Cyberpunk's dialogs and menus fade from cyan to fuchsia again instead of being one dark color.": {
+      "id": "fca203482a6f36b09515e78fff1ba1bc4e6ea2db",
       "date": "2026-12-24"
     }
   }
